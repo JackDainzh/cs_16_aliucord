@@ -5,7 +5,7 @@
         "author": "dom1torii \/ port",
         "license": "Unspecified",
         "description": "VGUI-inspired olive green and mustard theme ported from Vencord CSS."
-        "updater": "https:\/\/github.com\/JackDainzh\/cs_16_aliucord\/blob\/main\/VGUICord_Aliucord_ArialPixel.json"
+        "updater": "https:\/\/raw.githubusercontent.com\/JackDainzh\/cs_16_aliucord\/refs\/heads\/main\/VGUICord_Aliucord_ArialPixel.json"
     },
     "background": {},
     "fonts": {
