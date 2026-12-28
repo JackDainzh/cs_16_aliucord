@@ -4,12 +4,12 @@
         "version": "1.0.1",
         "author": "dom1torii \/ port",
         "license": "Unspecified",
-        "description": "VGUI-inspired olive green and mustard theme ported from Vencord CSS."
+        "description": "VGUI-inspired olive green and mustard theme ported from Vencord CSS.",
         "updater": "https:\/\/raw.githubusercontent.com\/JackDainzh\/cs_16_aliucord\/refs\/heads\/main\/VGUICord_Aliucord_ArialPixel.json"
     },
     "background": {},
     "fonts": {
-        "*": "https:\/\/github.com\/JackDainzh\/cs_16_aliucord\/blob\/main\/ArialPixel.ttf"
+        "*": "https:\/\/raw.githubusercontent.com\/JackDainzh\/cs_16_aliucord\/refs\/heads\/main\/ArialPixel.ttf"
     },
     "simple_colors": {
         "background": -11904702,
